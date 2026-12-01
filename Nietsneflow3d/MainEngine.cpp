@@ -93,6 +93,7 @@ LevelState MainEngine::displayTitleMenu(const LevelManager &levelManager)
         {
             continue;
         }
+        clock = std::chrono::system_clock::now();
         m_graphicEngine.runIteration(m_gamePaused);
         m_physicalEngine.runIteration(m_gamePaused);
         if(m_graphicEngine.windowShouldClose())
