@@ -671,7 +671,7 @@ void GraphicEngine::initGLWindow()
 {
     // glfw: initialize and configure
     // ------------------------------
-    glfwSetErrorCallback(glfw_error_callback);
+    // glfwSetErrorCallback(glfw_error_callback);
     glfwInit();
     glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 3);
     glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 3);
