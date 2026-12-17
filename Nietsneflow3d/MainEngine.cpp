@@ -1786,7 +1786,7 @@ void MainEngine::memCheckpointEnemiesData(bool loadFromCheckpoint, uint32_t enem
         enemyComp.m_life = m_memEnemiesStateFromCheckpoint[cmpt].m_life;
         if(m_memEnemiesStateFromCheckpoint[cmpt].m_dead)
         {
-            enemyComp.m_displayMode = EnemyDisplayMode_e::DEAD;
+            enemyComp.m_displayMode = EnemyDisplayMode_e::DYING;
             enemyComp.m_behaviourMode = EnemyBehaviourMode_e::DEAD;
             enemyComp.m_currentSprite = enemyComp.m_mapSpriteAssociate.find(EnemySpriteType_e::DYING)->second.second;
         }
