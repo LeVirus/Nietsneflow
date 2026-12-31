@@ -396,7 +396,14 @@ void MainEngine::saveGameProgress(uint32_t levelNum, std::optional<uint32_t> num
     {
         std::string date = m_refGame->saveGameProgressINI(m_memPlayerConfBeginLevel, m_memPlayerConfCheckpoint,
                                                           levelNum, saveNum, checkpointData);
-        m_graphicEngine.updateSaveNum(levelNum, saveNum, {}, date);
+        if(checkpointData)
+        {
+            m_graphicEngine.updateSaveNum(levelNum, saveNum, checkpointData->m_checkpointNum, date);
+        }
+        else
+        {
+            m_graphicEngine.updateSaveNum(levelNum, saveNum, std::nullopt, date);
+        }
     }
 }
 

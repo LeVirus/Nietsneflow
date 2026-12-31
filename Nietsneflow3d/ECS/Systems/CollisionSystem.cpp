@@ -1092,7 +1092,6 @@ bool CollisionSystem::treatCollisionPlayer(CollisionArgs &args, CircleCollisionC
             OptUint_t compNum = m_newComponentManager.getComponentEmplacement(args.entityNumB, Components_e::MAP_COORD_COMPONENT);
             assert(compNum);
             MapCoordComponent &mapComp = m_componentsContainer.m_vectMapCoordComp[*compNum];
-
             playerComp.m_checkpointReached = mapComp.m_coord;
             playerComp.m_currentCheckpoint = {checkpointComp.m_checkpointNumber, checkpointComp.m_direction};
             writePlayerInfo("Checkpoint Reached");
